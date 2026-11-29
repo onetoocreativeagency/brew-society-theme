@@ -654,6 +654,10 @@ bs-brand-list {
 }
 
 .bs-brand-hero__heading .bs-brand-hero__title {
+  /* The box is trimmed to the baseline, so descenders (the y of Funday) hang below it; Safari
+     clipped them. Room for them inside the box, taken back from the space below. */
+  padding-bottom: 0.25em;
+  margin-bottom: -0.21em;
   --bs-brand-title-size: clamp(var(--bs-text-3x-large), 17vw, var(--bs-text-4x-large));
   font-size: var(--bs-brand-title-size);
   font-size: min(var(--bs-brand-title-size), calc(100cqi / var(--bs-longest-word) / 0.5));

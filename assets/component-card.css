@@ -595,14 +595,15 @@
 }
 
 /* Brew Society product card (Figma Card 4127:3140, mobile 4246:2220).
-   An off-white 408:611 panel with the image contained, a label in its top-left corner,
-   then one row with the title on the left and the price on the right. */
+   An off-white 408:611 panel with the image filling it (cover: photos shot on a square left
+   white bands above and below when contained), a label in its top-left corner, then one row
+   with the title on the left and the price on the right. */
 .product-card-wrapper .card__media .media {
   background-color: transparent;
 }
 
 .product-card-wrapper .card__media .media img {
-  object-fit: contain;
+  object-fit: cover;
 }
 
 /* Product photos shot on white take on the panel colour. */
