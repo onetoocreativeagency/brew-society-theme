@@ -150,9 +150,7 @@
 }
 
 .bs-buy .product-media-container .media > img {
-  box-sizing: border-box;
-  padding: 8%;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .bs-buy .thumbnail-slider.thumbnail-slider {
@@ -187,9 +185,7 @@
 }
 
 .bs-buy .thumbnail img {
-  box-sizing: border-box;
-  padding: 10%;
-  object-fit: contain;
+  object-fit: cover;
   mix-blend-mode: multiply;
 }
 
