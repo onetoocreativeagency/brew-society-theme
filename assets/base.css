@@ -3600,3 +3600,22 @@ details-disclosure > details {
   }
 }
 
+
+/*
+  Display headings trim their box to the baseline (text-box), so the tails of g, j, p, q
+  and y hang below it. A following section that animates in (transform) paints over
+  them and cuts them off, as on "Shop". Lifting the headings keeps the tails on top.
+*/
+.collection-hero__title,
+.bs-page-heading__title,
+.bs-brand-hero__title,
+.bs-404__title,
+.shopify-policy__title h1,
+.bs-hero-trail__heading,
+.bs-statement__text,
+.bs-brand-more__heading,
+.bs-steps__heading,
+.bs-steps__closing {
+  position: relative;
+  z-index: 1;
+}
