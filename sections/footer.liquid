@@ -270,7 +270,7 @@
     "@type": "Organization",
     "name": {{ bs_shop_name | json }},
     "url": {{ request.origin | append: routes.root_url | json }},
-    "logo": {{ 'bs-logo-schema.png' | asset_url | prepend: 'https:' | json }},
+    "logo": {{ 'bs-logo-schema-wordmark.png' | asset_url | prepend: 'https:' | json }},
     {%- if section.settings.email != blank %}
       "email": {{ section.settings.email | strip | json }},
     {%- endif -%}
