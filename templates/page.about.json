@@ -29,7 +29,7 @@
     "intro": {
       "type": "bs-statement",
       "settings": {
-        "text": "<strong>BrewSociety imports and distributes food and drink brands to independent retailers and food-service venues across Australia. We’re based in Melbourne, VIC and we’ve been doing this since 2019.</strong>",
+        "text": "<strong>BrewSociety imports and distributes food and drink brands to independent retailers and food-service venues across Australia. We’re based in Melbourne, VIC and we’ve been doing this since 2020.</strong>",
         "break_after_bold": false,
         "paragraph": true,
         "scroll_reveal": true,
