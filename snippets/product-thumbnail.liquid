@@ -75,7 +75,7 @@
       {% endcase %}
     </span>
     {%- render 'loading-spinner' -%}
-    <div class="product__media media media--transparent{% if media.preview_image.aspect_ratio > 1.2 %} bs-media--wide{% endif %}">
+    <div class="product__media media media--transparent{% if media.preview_image.aspect_ratio > 1.2 %}{% unless media.preview_image.src contains 'Screenshot' %} bs-media--wide{% endunless %}{% endif %}">
       {{
         media.preview_image
         | image_url: width: 1946
