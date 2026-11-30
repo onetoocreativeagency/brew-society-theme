@@ -29,7 +29,7 @@
     "intro": {
       "type": "bs-statement",
       "settings": {
-        "text": "<strong>BrewSociety imports and distributes food and drink brands to independent retailers and food-service venues across Australia. We’re based in Melbourne, VIC and we’ve been doing this since 2019.</strong>",
+        "text": "<strong>BrewSociety imports and distributes food and drink brands to independent retailers and food-service venues across Australia. We’re based in Melbourne, VIC and we’ve been doing this since 2020.</strong>",
         "break_after_bold": false,
         "paragraph": true,
         "scroll_reveal": true,
@@ -89,7 +89,7 @@
       ],
       "settings": {
         "label": "About",
-        "text": "<p>We started as a cafe supplier. Today most of what we do is bring brands into Australia that nobody else has, and get them onto the shelves of the grocers, pantries and delis that care about what they stock.</p><p>We still supply cafes and restaurants every week, and we still carry the staples that keep a cafe running. The difference now is the range around them.</p>",
+        "text": "<p>We are a national Independent Retail supplier. We service Victoria directly using our own fleet, and work with our interstate distribution partners to develop our exclusive import and company owned brands nationally. We also have a sizeable, fast growing Food Service business in the Greater Melbourne region.</p>",
         "position": "right",
         "color_scheme": "scheme-2",
         "padding_top": 16,
@@ -118,7 +118,7 @@
           "type": "step",
           "settings": {
             "title": "Import",
-            "text": "We find brands local and overseas, bring them in, and handle the customs and compliance so a retailer here can order them like any local line.",
+            "text": "We find the best brands from around the globe, some we even find here in Australia.",
             "button_label": "",
             "button_link": "",
             "use_wholesale_link": false
@@ -128,7 +128,7 @@
           "type": "step",
           "settings": {
             "title": "Develop",
-            "text": "Our own deliveries across Victoria and NSW.",
+            "text": "We work closely with brand owners to help them curate their go-to-market strategy.",
             "button_label": "",
             "button_link": "",
             "use_wholesale_link": false
@@ -138,7 +138,7 @@
           "type": "step",
           "settings": {
             "title": "Distribute",
-            "text": "Brands we import get marketing here, a page on this site, and a sales team talking about them in store. We’re not a warehouse that waits for orders.",
+            "text": "We utilize our national, industry wide relationships to develop our portfolio brands across the country.",
             "button_label": "",
             "button_link": "",
             "use_wholesale_link": false
