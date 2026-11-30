@@ -606,6 +606,13 @@
   object-fit: cover;
 }
 
+/* Wide photos (a chocolate bar lying flat) show whole instead of losing their ends. */
+.product-card-wrapper .card__media .media.bs-media--wide img {
+  box-sizing: border-box;
+  padding: 0 8%;
+  object-fit: contain;
+}
+
 /* Product photos shot on white take on the panel colour. */
 .product-card-wrapper .card__inner .card__media {
   mix-blend-mode: multiply;

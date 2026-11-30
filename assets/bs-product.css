@@ -153,6 +153,13 @@
   object-fit: cover;
 }
 
+/* Wide photos show whole, as on the cards. */
+.bs-buy .product-media-container .media.bs-media--wide > img {
+  box-sizing: border-box;
+  padding: 0 8%;
+  object-fit: contain;
+}
+
 .bs-buy .thumbnail-slider.thumbnail-slider {
   display: block;
   margin: 0;
