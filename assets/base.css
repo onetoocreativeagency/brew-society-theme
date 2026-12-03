@@ -3602,20 +3602,40 @@ details-disclosure > details {
 
 
 /*
-  Display headings trim their box to the baseline (text-box), so the tails of g, j, p, q
-  and y hang below it. A following section that animates in (transform) paints over
-  them and cuts them off, as on "Shop". Lifting the headings keeps the tails on top.
+  Text across the theme trims its box to the cap height and the baseline (text-box), so the
+  tails of g, j, p, q and y hang below the box. Grid and flex items paint as one block, at the
+  same stage as section backgrounds, so the next section's background covered those tails
+  wherever text ended a section or a grid ("ordering" on the feature cards, "Shop" on Shop for
+  Home, product names in the last row). Lifting the trimmed text keeps the tails on top.
+  :where() adds no specificity, so anything that already positions these keeps its own value.
+  Drawers, menus and the sticky header still sit above them.
 */
-.collection-hero__title,
-.bs-page-heading__title,
-.bs-brand-hero__title,
-.bs-404__title,
-.shopify-policy__title h1,
-.bs-hero-trail__heading,
-.bs-statement__text,
-.bs-brand-more__heading,
-.bs-steps__heading,
-.bs-steps__closing {
+:where(
+  .bs-hero-trail__heading,
+  .bs-hero-trail__text,
+  .bs-statement__text,
+  .bs-feature-cards__title,
+  .bs-feature-cards__text,
+  .bs-steps__heading,
+  .bs-steps__labels p,
+  .bs-steps__title,
+  .bs-steps__text,
+  .bs-steps__closing,
+  .bs-facts__label,
+  .bs-page-heading__title,
+  .collection-hero__title,
+  .bs-brand-hero__title,
+  .bs-brand-more__heading,
+  .bs-brand-card__name,
+  .bs-brand-card__row > *,
+  .bs-breadcrumbs__count,
+  .bs-menu-count,
+  .card__heading,
+  .bs-card-price,
+  .cart__empty-text,
+  .bs-404__title,
+  .shopify-policy__title h1
+) {
   position: relative;
   z-index: 1;
 }
