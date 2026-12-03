@@ -102,6 +102,7 @@
   margin: 0;
   font-size: var(--bs-text-paragraph);
   line-height: 1.25;
+  text-wrap: balance;
   text-box: trim-both cap alphabetic;
 }
 
