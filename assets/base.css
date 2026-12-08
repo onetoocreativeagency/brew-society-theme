@@ -3630,12 +3630,19 @@ details-disclosure > details {
   .bs-brand-card__row > *,
   .bs-breadcrumbs__count,
   .bs-menu-count,
-  .card__heading,
-  .bs-card-price,
   .cart__empty-text,
   .bs-404__title,
   .shopify-policy__title h1
 ) {
   position: relative;
+  z-index: 1;
+}
+
+/*
+  Product names and prices sit inside the card's stretched link, so lifting them (position)
+  would shrink the link to the name and leave the image unclickable. Lift the whole card in
+  its grid instead: a flex or grid item takes z-index without being positioned.
+*/
+:where(.grid > .grid__item) {
   z-index: 1;
 }
